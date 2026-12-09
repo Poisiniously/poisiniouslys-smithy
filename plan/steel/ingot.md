@@ -1,4 +1,4 @@
 # Steel Ingot
-**Recipe:** 
-Blast Furnace:
-Iron
+**Recipe:** <br>
+Blast Furnace: <br>
+Iron <br>
