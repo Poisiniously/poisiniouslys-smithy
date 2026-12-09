@@ -1,5 +1,5 @@
 # Steel Sword
-**Attack Damage:** 7
-**Attack Speed:** 0.8
-**Durability:** 2300
-**Enchantability**: 14
+**Attack Damage:** 7 <br>
+**Attack Speed:** 0.8 <br>
+**Durability:** 2300 <br>
+**Enchantability**: 14 <br>
