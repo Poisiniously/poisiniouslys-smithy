@@ -1,2 +1,4 @@
-#Steel Ingot
-**Recipe:** Smelt Iron in Blast Furnace
+# Steel Ingot
+**Recipe:** 
+Blast Furnace:
+Iron
