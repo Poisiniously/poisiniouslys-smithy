@@ -19,14 +19,16 @@ public class ModBlocks {
                         .strength(4f)
                         .requiresTool()
                         .sounds(BlockSoundGroup.METAL)
-            ));
+            )
+    );
 
     public static final Block RAW_ROSE_GOLD_BLOCK = registerBlock("raw_rose_gold_block",
             new Block(AbstractBlock.Settings.create()
                     .strength(4f)
                     .requiresTool()
                     .sounds(BlockSoundGroup.METAL)
-            ));
+            )
+    );
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
