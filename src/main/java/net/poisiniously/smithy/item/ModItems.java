@@ -11,7 +11,8 @@ import net.minecraft.item.Item;
 public class ModItems {
 
     public static final Item ROSE_GOLD_INGOT = registerItem("rose_gold_ingot", new Item(new Item.Settings()));
-    public static final Item ROSE_GOLD_PICKAXE = registerItem("rose_gold_pickaxe", new Item(new Item.Settings()));
+    public static final Item ROSE_GOLD_PICKAXE = registerItem("rose_gold_pickaxe", new Item(new Item.Settings().maxDamage(190)));
+    public static final Item ROSE_GOLD_APPLE = registerItem("rose_gold_apple", new Item(new Item.Settings().food(ModFoodComponents.ROSE_GOLD_APPLE)));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(PoisiniouslySSmithy.MOD_ID, name), item);
@@ -25,6 +26,9 @@ public class ModItems {
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
             entries.add(ROSE_GOLD_PICKAXE);
+        });
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.FOOD_AND_DRINK).register(entries -> {
+            entries.add(ROSE_GOLD_APPLE);
         });
     }
 }

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "poisiniouslys-smithy:block/raw_rose_gold_block"
-  }
-}
